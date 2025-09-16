@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konsultan Perdagangan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero-wrapper" style="padding-bottom:0;min-height:100vh;">
+        <div id="particles-js-main" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:0;"></div>
+        <!-- Navbar sama seperti partnership & index -->
+        <header class="navbar" style="background:linear-gradient(90deg,#6a1b9a 0%,#512da8 100%);opacity:0.92;backdrop-filter:blur(8px);position:relative;z-index:999;padding:0;">
+            <div class="container nav-container" style="display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px;">
+                <!-- Logo di kiri -->
+                <div class="company-logo" style="flex:0 0 auto;display:flex;align-items:center;">
+                    <img src="LOGO.png" alt="Logo Perusahaan" class="logo-img" style="height:48px;max-width:180px;">
+                </div>
+                <!-- Navigasi menu di tengah -->
+                <nav class="main-nav" style="flex:1;display:flex;justify-content:center;">
+                    <ul style="display:flex;gap:32px;list-style:none;margin:0;padding:0;align-items:center;">
+                        <li><a href="index.html" style="font-weight:700;color:#fff;">Tentang</a></li>
+                        <li><a href="consultan.html" style="font-weight:700;color:#fff;">Consultan</a></li>
+                        <li><a href="partnership.html" style="font-weight:700;color:#fff;">Partnership</a></li>
+                        <li><a href="deposit.html" style="font-weight:700;color:#fff;">Deposit</a></li>
+                        <li><a href="contact.html" style="font-weight:700;color:#fff;">Kontak</a></li>
+                    </ul>
+                </nav>
+                <!-- Tombol bahasa & search di kanan -->
+                <div style="display:flex;align-items:center;gap:12px;">
+                    <button id="lang-toggle" style="padding:0.5rem 1.2rem;border-radius:24px;background:#ffd700;color:#4a00e0;font-weight:700;border:none;cursor:pointer;z-index:200;font-family:'Montserrat',Arial,sans-serif;">EN</button>
+                    <div class="search-icon">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Search_Icon.svg/1024px-Search_Icon.svg.png" alt="Search" style="height:24px;">
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Konten utama -->
+        <div class="container" style="max-width:700px;margin:auto;background:rgba(255,255,255,0.85);border-radius:18px;padding:2rem;box-shadow:0 4px 24px rgba(44,130,201,0.10);backdrop-filter:blur(2px);position:relative;z-index:2;margin-top:3rem;">
+            <h2 style="color:#5119d2;text-align:center;font-weight:800;margin-bottom:2rem;">Konsultan Trading</h2>
+            <div style="display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:center;margin-bottom:2rem;">
+                <div style="background:linear-gradient(120deg,#e3e6ee 0%,#f8f9fa 100%);box-shadow:0 4px 15px rgba(44,130,201,0.08);border-radius:16px;padding:2rem 1.5rem;min-width:250px;max-width:340px;display:flex;flex-direction:column;align-items:center;">
+                    <img src="image.png" alt="Foto Konsultan" style="width:110px;height:110px;border-radius:50%;object-fit:cover;margin-bottom:1rem;border:4px solid #1976d2;box-shadow:0 2px 12px rgba(44,130,201,0.10);">
+                    <h3 style="color:hsl(260, 100%, 44%);font-weight:700;margin-bottom:1rem;">Profil Konsultan</h3>
+                    <ul style="color:#333;font-size:1.05rem;line-height:1.7;text-align:left;">
+                        <li>Nama: Roderick Thierry</li>
+                        <li>Pengalaman: 6 tahun di pasar saham dan kripto</li>
+                        <li>Keahlian: Analisis teknikal, manajemen risiko, strategi portofolio</li>
+                    </ul>
+                </div>
+                <div style="background:linear-gradient(120deg,#e3e6ee 0%,#f8f9fa 100%);box-shadow:0 4px 15px rgba(44,130,201,0.08);border-radius:16px;padding:2rem 1.5rem;min-width:250px;max-width:340px;">
+                    <h3 style="color:#4a00e0;font-weight:700;margin-bottom:1rem;">Layanan Konsultasi</h3>
+                    <ul style="color:#333;font-size:1.05rem;line-height:1.7;">
+                        <li>Konsultasi strategi trading</li>
+                        <li>Review portofolio investasi</li>
+                        <li>Pendampingan trading harian</li>
+                        <li>Manajemen risiko dan psikologi trading</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="margin-bottom:2rem;text-align:center;">
+                <h3 style="color:#4a00e0;font-weight:700;">Hubungi Konsultan</h3>
+                <a href="https://wa.me/6281234567890" target="_blank" class="btn-hero" style="background:#25d366;color:#fff;margin:0 8px;display:inline-flex;align-items:center;gap:8px;">WhatsApp</a>
+            </div>
+        </div>
+    </div>
+    <footer style="margin-top:3rem;">
+        <div class="container">
+            <p>&copy; 2025 Wealthfront. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+    const langToggle = document.getElementById('lang-toggle');
+    let lang = 'id';
+    langToggle.addEventListener('click', function() {
+        lang = lang === 'id' ? 'en' : 'id';
+        langToggle.textContent = lang === 'id' ? 'EN' : 'ID';
+        // Tambahkan logika terjemahan konten di sini jika diperlukan
+    });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
+    <script>
+    tsParticles.load("particles-js-main", {
+        background: { color: { value: "transparent" } },
+        fpsLimit: 60,
+        particles: {
+            color: { value: ["#fff", "#90caf9", "#1976d2", "#6ec6ff"] },
+            links: { enable: true, color: "#90caf9", opacity: 0.4 },
+            move: { enable: true, speed: 2.2 },
+            number: { value: 80 },
+            opacity: { value: 0.7 },
+            shape: { type: ["circle"] },
+            size: { value: 3 }
+        },
+        detectRetina: true
+    });
+    </script>
+</body>
+</html>

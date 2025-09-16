@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nama Perusahaan - Konsultan Perdagangan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="hero-wrapper">
+        <div id="particles-js-main" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:0;"></div>
+        <header class="navbar" style="background:linear-gradient(90deg,#6a1b9a 0%,#512da8 100%);opacity:0.92;backdrop-filter:blur(8px);position:relative;z-index:999;padding:0;">
+    <div class="container nav-container" style="display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px;">
+        <!-- Logo di kiri -->
+        <div class="company-logo" style="flex:0 0 auto;display:flex;align-items:center;">
+            <img src="LOGO.png" alt="Logo Perusahaan" class="logo-img" style="height:48px;max-width:180px;">
+        </div>
+        <!-- Navigasi menu di tengah -->
+        <nav class="main-nav" style="flex:1;display:flex;justify-content:center;">
+            <ul style="display:flex;gap:32px;list-style:none;margin:0;padding:0;align-items:center;">
+                <li><a href="#about-us" style="font-weight:700;color:#fff;">Tentang</a></li>
+                <li><a href="consultan.html" style="font-weight:700;color:#fff;">Consultan</a></li>
+                <li><a href="partnership.html" style="font-weight:700;color:#fff;">Partnership</a></li>
+                <li><a href="deposit.html" style="font-weight:700;color:#fff;">Deposit</a></li>
+                <li><a href="#contact-section" style="font-weight:700;color:#fff;">Kontak</a></li>
+            </ul>
+        </nav>
+        <!-- Tombol bahasa & search di kanan -->
+        <div style="display:flex;align-items:center;gap:12px;">
+            <button id="lang-toggle" style="padding:0.5rem 1.2rem;border-radius:24px;background:#ffd700;color:#4a00e0;font-weight:700;border:none;cursor:pointer;z-index:200;font-family:'Montserrat',Arial,sans-serif;">EN</button>
+            <div class="search-icon">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Search_Icon.svg/1024px-Search_Icon.svg.png" alt="Search" style="height:24px;">
+            </div>
+        </div>
+    </div>
+</header>
+
+        <section id="hero-landing">
+            <div class="container hero-content">
+                <h1 class="hero-title" id="hero-title-id">Membangun Kekayaan dan Kesuksesan Finansial Anda dengan Strategi Perdagangan Kelas Dunia</h1>
+                <h1 class="hero-title" id="hero-title-en" style="display:none;">Build Your Wealth and Financial Success with World-Class Trading Strategies</h1>
+                <p class="hero-description" id="hero-desc-id">Seperti halnya Wealthfront yang mengoptimalkan investasi, kami menyediakan konsultasi perdagangan yang profesional, akurat, dan terpercaya untuk membantu Anda mencapai tujuan finansial dan membangun masa depan yang lebih kokoh.</p>
+                <p class="hero-description" id="hero-desc-en" style="display:none;">Just like Wealthfront optimizes investments, we provide professional, accurate, and trusted trading consulting to help you achieve your financial goals and build a stronger future.</p>
+                <a href="#about-us" class="btn-hero" id="btn-learn-id">PELAJARI LEBIH LANJUT</a>
+                <a href="#about-us" class="btn-hero" id="btn-learn-en" style="display:none;">LEARN MORE</a>
+                <div class="pagination-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="about-us" class="content-section">
+        <div class="container">
+            <h2 id="about-title-id">Tentang Kami</h2>
+            <h2 id="about-title-en" style="display:none;">About Us</h2>
+            <p id="about-desc-id">Kami adalah tim konsultan perdagangan berpengalaman yang berfokus pada pasar finansial modern, dengan keahlian khusus di dunia Cryptocurrency. Misi kami adalah memberdayakan Anda dengan strategi canggih dan panduan ahli. Layaknya pendekatan inovatif yang dilakukan oleh Wealthfront dalam mengotomatisasi investasi untuk pertumbuhan jangka panjang, kami menerapkan prinsip yang sama dalam analisis data dan strategi perdagangan untuk membantu klien menavigasi volatilitas pasar kripto. Dengan rekam jejak yang terbukti, kami berkomitmen untuk membantu Anda membangun dan mengamankan masa depan finansial Anda di era aset digital.</p>
+            <p id="about-desc-en" style="display:none;">We are an experienced trading consulting team focused on modern financial markets, with special expertise in Cryptocurrency. Our mission is to empower you with advanced strategies and expert guidance. Just like Wealthfront's innovative approach to automating long-term investment growth, we apply the same principles in data analysis and trading strategies to help clients navigate crypto market volatility. With a proven track record, we are committed to helping you build and secure your financial future in the digital asset era.</p>
+        </div>
+    </section>
+
+    <section id="services-section" class="content-section">
+        <div class="container">
+            <h2>Layanan Kami</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Analisis Pasar Mendalam</h3>
+                    <p>Wawasan akurat tentang tren pasar global dan data fundamental untuk keputusan investasi yang cerdas.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Strategi Portofolio Personal</h3>
+                    <p>Pengembangan rencana portofolio yang disesuaikan dengan profil risiko dan tujuan finansial Anda.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Manajemen Risiko Profesional</h3>
+                    <p>Identifikasi dan mitigasi risiko secara proaktif untuk melindungi aset Anda di pasar yang dinamis.</p>
+                </div>
+            </div>
+            <!-- Widget CoinGecko Chart -->
+            <div style="margin-top:40px;">
+                <h3 style="text-align:center;color:#6918b4;font-weight:700;margin-bottom:16px;">Grafik Cryptocurrency Real-Time</h3>
+                <script src="https://widgets.coingecko.com/gecko-coin-price-marquee-widget.js"></script>
+<gecko-coin-price-marquee-widget locale="en" outlined="true" coin-ids="" initial-currency="usd"></gecko-coin-price-marquee-widget>
+                <div style="background:rgba(255,255,255,0.85);border-radius:18px;box-shadow:0 4px 24px rgba(30,64,175,0.08);padding:24px;">
+                    <script src="https://widgets.coingecko.com/gecko-coin-list-widget.js"></script>
+                    <gecko-coin-list-widget locale="en" outlined="true" coin-ids="" initial-currency="usd"></gecko-coin-list-widget>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-section" class="content-section">
+        <div class="container">
+                    </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2021 Wealthfront. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    const langToggle = document.getElementById('lang-toggle');
+    let lang = 'id';
+    langToggle.addEventListener('click', function() {
+        lang = lang === 'id' ? 'en' : 'id';
+        // Hero section
+        document.getElementById('hero-title-id').style.display = lang === 'id' ? '' : 'none';
+        document.getElementById('hero-title-en').style.display = lang === 'en' ? '' : 'none';
+        document.getElementById('hero-desc-id').style.display = lang === 'id' ? '' : 'none';
+        document.getElementById('hero-desc-en').style.display = lang === 'en' ? '' : 'none';
+        document.getElementById('btn-learn-id').style.display = lang === 'id' ? '' : 'none';
+        document.getElementById('btn-learn-en').style.display = lang === 'en' ? '' : 'none';
+        // About section
+        document.getElementById('about-title-id').style.display = lang === 'id' ? '' : 'none';
+        document.getElementById('about-title-en').style.display = lang === 'en' ? '' : 'none';
+        document.getElementById('about-desc-id').style.display = lang === 'id' ? '' : 'none';
+        document.getElementById('about-desc-en').style.display = lang === 'en' ? '' : 'none';
+        // Toggle button text
+        langToggle.textContent = lang === 'id' ? 'EN' : 'ID';
+    });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
+    <script>
+    tsParticles.load("particles-js-main", {
+        background: { color: { value: "transparent" } },
+        fpsLimit: 60,
+        particles: {
+            color: { value: ["#fff", "#90caf9", "#1976d2", "#6ec6ff"] },
+            links: { enable: true, color: "#90caf9", opacity: 0.4 },
+            move: { enable: true, speed: 2.2 },
+            number: { value: 80 },
+            opacity: { value: 0.7 },
+            shape: { type: ["circle"] },
+            size: { value: 3 }
+        },
+        detectRetina: true
+    });
+    </script>
+</body>
+</html>
